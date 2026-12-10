@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "mode": "hard_cut",
+  "beat_flash": false,
+  "audio_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\beat_120bpm.wav",
+  "audio_offset_sec": 0.0,
+  "tempo_bpm": 120.185,
+  "fps": 30.0,
+  "fps_str": "30",
+  "width": 640,
+  "height": 360,
+  "total_frames": 180,
+  "duration_sec": 6.0,
+  "segment_count": 12,
+  "clips": [
+    {
+      "path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "name": "clip_a.mp4",
+      "width": 640,
+      "height": 360,
+      "duration_sec": 8.0,
+      "fps": 30.0,
+      "fps_str": "30/1"
+    },
+    {
+      "path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "name": "clip_b.mp4",
+      "width": 640,
+      "height": 360,
+      "duration_sec": 8.0,
+      "fps": 30.0,
+      "fps_str": "30/1"
+    },
+    {
+      "path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "name": "clip_c.mp4",
+      "width": 640,
+      "height": 360,
+      "duration_sec": 8.0,
+      "fps": 30.0,
+      "fps_str": "30/1"
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "start_frame": 0,
+      "end_frame": 15,
+      "duration_frames": 15,
+      "start_sec": 0.0,
+      "end_sec": 0.5,
+      "duration_sec": 0.5,
+      "beat_time_sec": 0.0,
+      "quantization_error_ms": 0.0,
+      "beat_strength": 0.5,
+      "is_downbeat": true,
+      "clip_index": 0,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "src_in_sec": 0.0,
+      "src_out_sec": 0.5,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 0.0,
+            "src_out_sec": 0.5,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "start_frame": 15,
+      "end_frame": 31,
+      "duration_frames": 16,
+      "start_sec": 0.5,
+      "end_sec": 1.033333,
+      "duration_sec": 0.533333,
+      "beat_time_sec": 0.515513,
+      "quantization_error_ms": -15.513,
+      "beat_strength": 0.6583,
+      "is_downbeat": false,
+      "clip_index": 1,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "src_in_sec": 0.0,
+      "src_out_sec": 0.533333,
+      "src_duration_sec": 0.533333,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 16,
+            "src_in_sec": 0.0,
+            "src_out_sec": 0.533333,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "start_frame": 31,
+      "end_frame": 46,
+      "duration_frames": 15,
+      "start_sec": 1.033333,
+      "end_sec": 1.533333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 1.016802,
+      "quantization_error_ms": 16.531,
+      "beat_strength": 0.6254,
+      "is_downbeat": false,
+      "clip_index": 2,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "src_in_sec": 0.0,
+      "src_out_sec": 0.5,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 0.0,
+            "src_out_sec": 0.5,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "start_frame": 46,
+      "end_frame": 61,
+      "duration_frames": 15,
+      "start_sec": 1.533333,
+      "end_sec": 2.033333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 1.518248,
+      "quantization_error_ms": 15.085,
+      "beat_strength": 0.6672,
+      "is_downbeat": false,
+      "clip_index": 0,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "src_in_sec": 0.5,
+      "src_out_sec": 1.0,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 0.5,
+            "src_out_sec": 1.0,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "start_frame": 61,
+      "end_frame": 76,
+      "duration_frames": 15,
+      "start_sec": 2.033333,
+      "end_sec": 2.533333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 2.019296,
+      "quantization_error_ms": 14.037,
+      "beat_strength": 0.7142,
+      "is_downbeat": true,
+      "clip_index": 1,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "src_in_sec": 0.533333,
+      "src_out_sec": 1.033333,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 0.533333,
+            "src_out_sec": 1.033333,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "start_frame": 76,
+      "end_frame": 91,
+      "duration_frames": 15,
+      "start_sec": 2.533333,
+      "end_sec": 3.033333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 2.519022,
+      "quantization_error_ms": 14.311,
+      "beat_strength": 0.7652,
+      "is_downbeat": false,
+      "clip_index": 2,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "src_in_sec": 0.5,
+      "src_out_sec": 1.0,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 0.5,
+            "src_out_sec": 1.0,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "start_frame": 91,
+      "end_frame": 106,
+      "duration_frames": 15,
+      "start_sec": 3.033333,
+      "end_sec": 3.533333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 3.018929,
+      "quantization_error_ms": 14.404,
+      "beat_strength": 0.8236,
+      "is_downbeat": false,
+      "clip_index": 0,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "src_in_sec": 1.0,
+      "src_out_sec": 1.5,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 1.0,
+            "src_out_sec": 1.5,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "start_frame": 106,
+      "end_frame": 121,
+      "duration_frames": 15,
+      "start_sec": 3.533333,
+      "end_sec": 4.033333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 3.518648,
+      "quantization_error_ms": 14.685,
+      "beat_strength": 0.8908,
+      "is_downbeat": false,
+      "clip_index": 1,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "src_in_sec": 1.033333,
+      "src_out_sec": 1.533333,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 1.033333,
+            "src_out_sec": 1.533333,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "start_frame": 121,
+      "end_frame": 136,
+      "duration_frames": 15,
+      "start_sec": 4.033333,
+      "end_sec": 4.533333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 4.018419,
+      "quantization_error_ms": 14.914,
+      "beat_strength": 0.9607,
+      "is_downbeat": true,
+      "clip_index": 2,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "src_in_sec": 1.0,
+      "src_out_sec": 1.5,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 1.0,
+            "src_out_sec": 1.5,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "start_frame": 136,
+      "end_frame": 151,
+      "duration_frames": 15,
+      "start_sec": 4.533333,
+      "end_sec": 5.033333,
+      "duration_sec": 0.5,
+      "beat_time_sec": 4.5177,
+      "quantization_error_ms": 15.633,
+      "beat_strength": 1.0,
+      "is_downbeat": false,
+      "clip_index": 0,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "src_in_sec": 1.5,
+      "src_out_sec": 2.0,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 1.5,
+            "src_out_sec": 2.0,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "start_frame": 151,
+      "end_frame": 165,
+      "duration_frames": 14,
+      "start_sec": 5.033333,
+      "end_sec": 5.5,
+      "duration_sec": 0.466667,
+      "beat_time_sec": 5.017109,
+      "quantization_error_ms": 16.224,
+      "beat_strength": 0.9604,
+      "is_downbeat": false,
+      "clip_index": 1,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "src_in_sec": 1.533333,
+      "src_out_sec": 2.0,
+      "src_duration_sec": 0.466667,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 14,
+            "src_in_sec": 1.533333,
+            "src_out_sec": 2.0,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "start_frame": 165,
+      "end_frame": 180,
+      "duration_frames": 15,
+      "start_sec": 5.5,
+      "end_sec": 6.0,
+      "duration_sec": 0.5,
+      "beat_time_sec": 5.516557,
+      "quantization_error_ms": -16.557,
+      "beat_strength": 0.9185,
+      "is_downbeat": false,
+      "clip_index": 2,
+      "clip_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "src_in_sec": 1.5,
+      "src_out_sec": 2.0,
+      "src_duration_sec": 0.5,
+      "mode": "hard_cut",
+      "velocity": {
+        "curve": "linear",
+        "depth": 0.0,
+        "avg_speed": 1.0,
+        "peak_speed": 1.0,
+        "min_speed": 1.0,
+        "subphases": [
+          {
+            "phase": "constant",
+            "offset_frames": 0,
+            "duration_frames": 15,
+            "src_in_sec": 1.5,
+            "src_out_sec": 2.0,
+            "playback_rate": 1.0
+          }
+        ]
+      }
+    }
+  ]
+}

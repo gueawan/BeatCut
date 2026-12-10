@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "audio_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\beat_120bpm.wav",
+  "source_offset_sec": 0.0,
+  "duration_sec": 6.0,
+  "sample_rate": 22050,
+  "hop_length": 256,
+  "mode": "beats",
+  "percussive_hpss": true,
+  "tempo_bpm": 120.185,
+  "beats_per_bar": 4,
+  "downbeat_phase": 3,
+  "beat_count": 11,
+  "beats": [
+    {
+      "index": 0,
+      "time_sec": 0.515513,
+      "strength": 0.6583,
+      "is_downbeat": false,
+      "interval_sec": 0.501289
+    },
+    {
+      "index": 1,
+      "time_sec": 1.016802,
+      "strength": 0.6254,
+      "is_downbeat": false,
+      "interval_sec": 0.501445
+    },
+    {
+      "index": 2,
+      "time_sec": 1.518248,
+      "strength": 0.6672,
+      "is_downbeat": false,
+      "interval_sec": 0.501048
+    },
+    {
+      "index": 3,
+      "time_sec": 2.019296,
+      "strength": 0.7142,
+      "is_downbeat": true,
+      "interval_sec": 0.499727
+    },
+    {
+      "index": 4,
+      "time_sec": 2.519022,
+      "strength": 0.7652,
+      "is_downbeat": false,
+      "interval_sec": 0.499906
+    },
+    {
+      "index": 5,
+      "time_sec": 3.018929,
+      "strength": 0.8236,
+      "is_downbeat": false,
+      "interval_sec": 0.499719
+    },
+    {
+      "index": 6,
+      "time_sec": 3.518648,
+      "strength": 0.8908,
+      "is_downbeat": false,
+      "interval_sec": 0.499771
+    },
+    {
+      "index": 7,
+      "time_sec": 4.018419,
+      "strength": 0.9607,
+      "is_downbeat": true,
+      "interval_sec": 0.499281
+    },
+    {
+      "index": 8,
+      "time_sec": 4.5177,
+      "strength": 1.0,
+      "is_downbeat": false,
+      "interval_sec": 0.499409
+    },
+    {
+      "index": 9,
+      "time_sec": 5.017109,
+      "strength": 0.9604,
+      "is_downbeat": false,
+      "interval_sec": 0.499449
+    },
+    {
+      "index": 10,
+      "time_sec": 5.516557,
+      "strength": 0.9185,
+      "is_downbeat": false,
+      "interval_sec": 0.483443
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "mode": "velocity",
+  "beatFlash": true,
+  "audioName": "beat_120bpm.wav",
+  "audioPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\beat_120bpm.wav",
+  "audioOffsetSec": 0.0,
+  "tempoBpm": 120.185,
+  "fps": 30.0,
+  "width": 640,
+  "height": 360,
+  "durationInFrames": 180,
+  "segments": [
+    {
+      "index": 0,
+      "startFrame": 0,
+      "durationFrames": 15,
+      "beatTimeSec": 0.0,
+      "beatStrength": 0.5,
+      "isDownbeat": true,
+      "clipName": "clip_a.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "srcInSec": 0.0,
+      "srcOutSec": 0.45,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.0,
+          "srcOutSec": 0.141382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 0.141382,
+          "srcOutSec": 0.308618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 0.308618,
+          "srcOutSec": 0.45,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "startFrame": 15,
+      "durationFrames": 16,
+      "beatTimeSec": 0.515513,
+      "beatStrength": 0.6583,
+      "isDownbeat": false,
+      "clipName": "clip_b.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "srcInSec": 0.0,
+      "srcOutSec": 0.48,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 4,
+          "srcInSec": 0.0,
+          "srcOutSec": 0.168142,
+          "playbackRate": 1.2611
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 4,
+          "durationFrames": 8,
+          "srcInSec": 0.168142,
+          "srcOutSec": 0.311858,
+          "playbackRate": 0.5389
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 4,
+          "srcInSec": 0.311858,
+          "srcOutSec": 0.48,
+          "playbackRate": 1.2611
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "startFrame": 31,
+      "durationFrames": 15,
+      "beatTimeSec": 1.016802,
+      "beatStrength": 0.6254,
+      "isDownbeat": false,
+      "clipName": "clip_c.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "srcInSec": 0.0,
+      "srcOutSec": 0.45,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.0,
+          "srcOutSec": 0.141382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 0.141382,
+          "srcOutSec": 0.308618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 0.308618,
+          "srcOutSec": 0.45,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "startFrame": 46,
+      "durationFrames": 15,
+      "beatTimeSec": 1.518248,
+      "beatStrength": 0.6672,
+      "isDownbeat": false,
+      "clipName": "clip_a.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "srcInSec": 0.45,
+      "srcOutSec": 0.9,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.45,
+          "srcOutSec": 0.591382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 0.591382,
+          "srcOutSec": 0.758618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 0.758618,
+          "srcOutSec": 0.9,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "startFrame": 61,
+      "durationFrames": 15,
+      "beatTimeSec": 2.019296,
+      "beatStrength": 0.7142,
+      "isDownbeat": true,
+      "clipName": "clip_b.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "srcInSec": 0.48,
+      "srcOutSec": 0.93,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.48,
+          "srcOutSec": 0.621382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 0.621382,
+          "srcOutSec": 0.788618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 0.788618,
+          "srcOutSec": 0.93,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "startFrame": 76,
+      "durationFrames": 15,
+      "beatTimeSec": 2.519022,
+      "beatStrength": 0.7652,
+      "isDownbeat": false,
+      "clipName": "clip_c.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "srcInSec": 0.45,
+      "srcOutSec": 0.9,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.45,
+          "srcOutSec": 0.591382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 0.591382,
+          "srcOutSec": 0.758618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 0.758618,
+          "srcOutSec": 0.9,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "startFrame": 91,
+      "durationFrames": 15,
+      "beatTimeSec": 3.018929,
+      "beatStrength": 0.8236,
+      "isDownbeat": false,
+      "clipName": "clip_a.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "srcInSec": 0.9,
+      "srcOutSec": 1.35,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.9,
+          "srcOutSec": 1.041382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 1.041382,
+          "srcOutSec": 1.208618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 1.208618,
+          "srcOutSec": 1.35,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "startFrame": 106,
+      "durationFrames": 15,
+      "beatTimeSec": 3.518648,
+      "beatStrength": 0.8908,
+      "isDownbeat": false,
+      "clipName": "clip_b.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "srcInSec": 0.93,
+      "srcOutSec": 1.38,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.93,
+          "srcOutSec": 1.071382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 1.071382,
+          "srcOutSec": 1.238618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 1.238618,
+          "srcOutSec": 1.38,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "startFrame": 121,
+      "durationFrames": 15,
+      "beatTimeSec": 4.018419,
+      "beatStrength": 0.9607,
+      "isDownbeat": true,
+      "clipName": "clip_c.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "srcInSec": 0.9,
+      "srcOutSec": 1.35,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 0.9,
+          "srcOutSec": 1.041382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 1.041382,
+          "srcOutSec": 1.208618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 1.208618,
+          "srcOutSec": 1.35,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "startFrame": 136,
+      "durationFrames": 15,
+      "beatTimeSec": 4.5177,
+      "beatStrength": 1.0,
+      "isDownbeat": false,
+      "clipName": "clip_a.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+      "srcInSec": 1.35,
+      "srcOutSec": 1.8,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 1.35,
+          "srcOutSec": 1.491382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 1.491382,
+          "srcOutSec": 1.658618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 1.658618,
+          "srcOutSec": 1.8,
+          "playbackRate": 1.4138
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "startFrame": 151,
+      "durationFrames": 14,
+      "beatTimeSec": 5.017109,
+      "beatStrength": 0.9604,
+      "isDownbeat": false,
+      "clipName": "clip_b.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+      "srcInSec": 1.38,
+      "srcOutSec": 1.8,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 1.38,
+          "srcOutSec": 1.516468,
+          "playbackRate": 1.3647
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 8,
+          "srcInSec": 1.516468,
+          "srcOutSec": 1.663532,
+          "playbackRate": 0.5515
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 11,
+          "durationFrames": 3,
+          "srcInSec": 1.663532,
+          "srcOutSec": 1.8,
+          "playbackRate": 1.3647
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "startFrame": 165,
+      "durationFrames": 15,
+      "beatTimeSec": 5.516557,
+      "beatStrength": 0.9185,
+      "isDownbeat": false,
+      "clipName": "clip_c.mp4",
+      "clipPath": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4",
+      "srcInSec": 1.35,
+      "srcOutSec": 1.8,
+      "mode": "velocity",
+      "velocityDepth": 0.78,
+      "subphases": [
+        {
+          "phase": "impact",
+          "offsetFrames": 0,
+          "durationFrames": 3,
+          "srcInSec": 1.35,
+          "srcOutSec": 1.491382,
+          "playbackRate": 1.4138
+        },
+        {
+          "phase": "slowmo",
+          "offsetFrames": 3,
+          "durationFrames": 9,
+          "srcInSec": 1.491382,
+          "srcOutSec": 1.658618,
+          "playbackRate": 0.5575
+        },
+        {
+          "phase": "leadin",
+          "offsetFrames": 12,
+          "durationFrames": 3,
+          "srcInSec": 1.658618,
+          "srcOutSec": 1.8,
+          "playbackRate": 1.4138
+        }
+      ]
+    }
+  ]
+}

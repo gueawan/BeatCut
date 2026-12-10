@@ -1,0 +1,24 @@
+{
+  "audio_path": "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\beat_120bpm.wav",
+  "bpm": 120.0,
+  "duration_sec": 6.0,
+  "expected_beat_times_sec": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5
+  ],
+  "clips": [
+    "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_a.mp4",
+    "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_b.mp4",
+    "C:\\Users\\LENOVO\\.gemini\\antigravity\\scratch\\auto-beat-sync\\tests\\fixtures\\clip_c.mp4"
+  ]
+}
